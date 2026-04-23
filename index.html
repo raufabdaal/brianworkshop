@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SBC Workshop — CNC Plasma Cutting Kampala | Custom Metal Gates, Art Panels, Signage</title>
+    
+    <meta name="description" content="Professional CNC plasma cutting in Kampala, Uganda. Custom metal gates, decorative panels, business signage, and architectural metalwork. 0.1mm precision. WhatsApp for a quote.">
+    <meta name="keywords" content="CNC plasma cutting Kampala, metal gates Uganda, custom metalwork Kampala, plasma cut signs Uganda, decorative metal panels Kampala">
+
+    <!-- Google Fonts: Orbitron (Display), Barlow (Body), Barlow Condensed (Labels) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500&family=Barlow:wght@300;400&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Core Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Local SEO Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "SBC Workshop",
+      "description": "CNC plasma cutting services in Kampala Uganda. Custom metal gates, art panels, signage and architectural metalwork.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kampala",
+        "addressCountry": "UG"
+      },
+      "telephone": "+256758019366",
+      "url": "https://sbcworkshop.co.ug",
+      "serviceType": [
+        "CNC Plasma Cutting",
+        "Metal Fabrication",
+        "Custom Metal Gates",
+        "Metal Signage",
+        "Metal Art Panels"
+      ],
+      "areaServed": "Uganda"
+    }
+    </script>
+    <!-- FAQ Schema for Featured Snippets -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What materials can you plasma cut in Kampala?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We cut mild steel (1-25mm), stainless steel (1-12mm), and aluminium (1-20mm). All materials available in Kampala with 24-72 hour turnaround."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get a plasma cutting quote in Uganda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WhatsApp us your design (DXF, PDF, or image), material preference, and quantity. We respond with a full quote within 2 hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the precision of CNC plasma cutting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our CNC plasma machine cuts to tolerances within 0.1mm, suitable for both decorative and structural applications."
+          }
+        }
+      ]
+    }
+    </script>
+    
+    <!--
+      PORTFOLIO PHOTO SETUP:
+      Place photos in: photos/work/
+      Name them: work-01.jpg through work-09.jpg
+      (or more — add additional .work-item divs)
+      
+      Set data-type on each item:
+      data-type="gates" | "art" | "signage" | 
+                 "architectural" | "custom"
+      
+      Recommended photo specs:
+      - JPG format, max 1200px wide
+      - Any aspect ratio works (masonry adapts)
+      - Actual CNC cut pieces on clean backgrounds photograph best
+      
+      The CSS filter will unify varied lighting automatically.
+    -->
+</head>
+<body>
+
+    <!-- Top Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <!-- Custom SVG Torch Tip Icon -->
+                <svg width="20" height="24" viewBox="0 0 20 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 0H16L12 16L10 24L8 16L4 0Z" fill="var(--plasma)"/>
+                    <line x1="10" y1="20" x2="10" y2="28" stroke="var(--plasma)" stroke-width="2"/>
+                    <line x1="5" y1="18" x2="2" y2="24" stroke="var(--plasma)" stroke-width="2"/>
+                    <line x1="15" y1="18" x2="18" y2="24" stroke="var(--plasma)" stroke-width="2"/>
+                </svg>
+                <span id="nav-business-name">SBC WORKSHOP</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="#work">Work</a>
+                <a href="#services">Services</a>
+                <a href="#process">Process</a>
+                <a href="#quote">Contact</a>
+            </div>
+            
+            <a href="#quote" class="quote-btn">Get a Quote</a>
+            
+            <!-- Hamburger Menu for Mobile -->
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle mobile menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-links">
+            <a href="#work" class="mobile-link">WORK</a>
+            <a href="#services" class="mobile-link">SERVICES</a>
+            <a href="#process" class="mobile-link">PROCESS</a>
+            <a href="#quote" class="mobile-link">CONTACT</a>
+        </div>
+    </div>
+
+    <!-- Section 1: Hero -->
+    <header class="hero">
+        <!-- Interactive Particle System Canvas -->
+        <canvas id="spark-canvas"></canvas>
+        
+        <div class="hero-content">
+            <div class="coord-label">// KAMPALA, UG &middot; 0&deg;19'N 32&deg;34'E &middot; CNC PLASMA</div>
+            
+            <h1 class="main-headline">
+                <span class="word-anim">WE CUT</span><br>
+                <span class="word-anim">METAL INTO</span><br>
+                <span class="word-anim plasma-text">ART<span class="period">.</span></span>
+            </h1>
+            
+            <p class="descriptor">
+                Precision plasma cutting on steel, aluminum, and stainless. Custom gates, signage, art panels, and architectural metalwork &mdash; built from your design or ours.
+            </p>
+            
+            <div class="hero-actions">
+                <a href="#work" class="btn-primary">View Our Work &darr;</a>
+                <a href="#quote" class="btn-secondary">Request a Cut</a>
+            </div>
+            
+            <div class="stat-strip">
+                <div class="stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Projects Cut</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">0.1mm</span>
+                    <span class="stat-label">Precision Tolerance</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">48hr</span>
+                    <span class="stat-label">Standard Turnaround</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator" id="scroll-indicator">
+            <div class="scroll-line"></div>
+            <div class="scroll-text">SCROLL</div>
+        </div>
+    </header>
+
+    <!-- Section 2: Portfolio Work -->
+    <section id="work" class="section work-section">
+        <div class="section-container">
+            <div class="section-label">// 01 &mdash; SELECTED WORK</div>
+            <h2 class="section-headline">What We've Cut</h2>
+            
+            <div class="filter-row" id="work-filters">
+                <button class="filter-pill active" data-filter="all">All</button>
+                <button class="filter-pill" data-filter="gates">Gates &amp; Fencing</button>
+                <button class="filter-pill" data-filter="art">Art Panels</button>
+                <button class="filter-pill" data-filter="signage">Signage</button>
+                <button class="filter-pill" data-filter="architectural">Architectural</button>
+                <button class="filter-pill" data-filter="custom">Custom Orders</button>
+            </div>
+            
+            <!-- JS populates this with masonry placeholder cards -->
+            <div class="masonry-grid" id="work-grid"></div>
+        </div>
+    </section>
+
+    <!-- Section 3: Services -->
+    <section id="services" class="section services-section">
+        <div class="top-gradient-line"></div>
+        <div class="section-container">
+            <div class="section-label">// 02 &mdash; WHAT WE CUT</div>
+            <h2 class="section-headline">The Full Range</h2>
+            
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card scroll-reveal">
+                    <svg class="service-icon" viewBox="0 0 40 40" fill="none">
+                        <path d="M5 40V10C5 10 15 5 20 5C25 5 35 10 35 10V40" stroke="var(--plasma)" stroke-width="2"/>
+                        <line x1="10" y1="15" x2="10" y2="40" stroke="var(--plasma)" stroke-width="2"/>
+                        <line x1="15" y1="10" x2="15" y2="40" stroke="var(--plasma)" stroke-width="2"/>
+                        <line x1="20" y1="10" x2="20" y2="40" stroke="var(--plasma)" stroke-width="2"/>
+                        <line x1="25" y1="10" x2="25" y2="40" stroke="var(--plasma)" stroke-width="2"/>
+                        <line x1="30" y1="15" x2="30" y2="40" stroke="var(--plasma)" stroke-width="2"/>
+                        <line x1="5" y1="25" x2="35" y2="25" stroke="var(--plasma)" stroke-width="2"/>
+                    </svg>
+                    <h3 class="service-title">Custom Gates &amp; Fencing</h3>
+                    <div class="service-spacer"></div>
+                    <p class="service-desc">Residential and commercial security gates with intricate plasma-cut decorative patterns. Standard and custom designs.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card scroll-reveal" style="--delay: 0.1s">
+                    <svg class="service-icon" viewBox="0 0 40 40" fill="none">
+                        <rect x="5" y="5" width="30" height="30" stroke="var(--plasma)" stroke-width="2"/>
+                        <circle cx="12" cy="12" r="3" stroke="var(--plasma)" stroke-width="1.5"/>
+                        <circle cx="28" cy="12" r="3" stroke="var(--plasma)" stroke-width="1.5"/>
+                        <circle cx="12" cy="28" r="3" stroke="var(--plasma)" stroke-width="1.5"/>
+                        <circle cx="28" cy="28" r="3" stroke="var(--plasma)" stroke-width="1.5"/>
+                        <path d="M12 20L20 12L28 20L20 28L12 20Z" stroke="var(--plasma)" stroke-width="1.5"/>
+                    </svg>
+                    <h3 class="service-title">Metal Art Panels</h3>
+                    <div class="service-spacer"></div>
+                    <p class="service-desc">Wall art, room dividers, and decorative screens. Any pattern &mdash; geometric, organic, portrait, or text.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card scroll-reveal" style="--delay: 0.2s">
+                    <svg class="service-icon" viewBox="0 0 40 40" fill="none">
+                        <rect x="2" y="10" width="36" height="20" rx="2" stroke="var(--plasma)" stroke-width="2"/>
+                        <path d="M10 23L14 17L18 23M12 20H16" stroke="var(--plasma)" stroke-width="2" stroke-linecap="square"/>
+                        <path d="M22 23V17H26C28 17 28 20 26 20H22M24 20L28 23" stroke="var(--plasma)" stroke-width="2" stroke-linecap="square"/>
+                    </svg>
+                    <h3 class="service-title">Business Signage</h3>
+                    <div class="service-spacer"></div>
+                    <p class="service-desc">Dimensional metal letters, logo cutouts, and directional signs that make a permanent first impression.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="service-card scroll-reveal" style="--delay: 0.3s">
+                    <svg class="service-icon" viewBox="0 0 40 40" fill="none">
+                        <rect x="8" y="4" width="24" height="32" stroke="var(--plasma)" stroke-width="2"/>
+                        <rect x="12" y="10" width="6" height="8" stroke="var(--plasma)" stroke-width="1.5"/>
+                        <rect x="22" y="10" width="6" height="8" stroke="var(--plasma)" stroke-width="1.5"/>
+                        <rect x="12" y="22" width="6" height="8" stroke="var(--plasma)" stroke-width="1.5"/>
+                        <rect x="22" y="22" width="6" height="8" stroke="var(--plasma)" stroke-width="1.5"/>
+                    </svg>
+                    <h3 class="service-title">Architectural Elements</h3>
+                    <div class="service-spacer"></div>
+                    <p class="service-desc">Balustrades, window grilles, ceiling features, and facade panels for residential and commercial architecture.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="service-card scroll-reveal" style="--delay: 0.4s">
+                    <svg class="service-icon" viewBox="0 0 40 40" fill="none">
+                        <rect x="4" y="6" width="32" height="28" stroke="var(--plasma)" stroke-width="2"/>
+                        <line x1="8" y1="6" x2="8" y2="34" stroke="var(--plasma)" stroke-width="1"/>
+                        <line x1="32" y1="6" x2="32" y2="34" stroke="var(--plasma)" stroke-width="1"/>
+                        <rect x="6" y="16" width="28" height="8" fill="var(--plasma-dim)" stroke="var(--plasma)" stroke-width="1.5"/>
+                        <circle cx="20" cy="20" r="3" fill="var(--plasma)"/>
+                        <circle cx="20" cy="20" r="1.5" fill="#080A0E"/>
+                    </svg>
+                    <h3 class="service-title">Custom Orders</h3>
+                    <div class="service-spacer"></div>
+                    <p class="service-desc">You bring the design, we bring the precision. DXF files, PDF drawings, or even hand sketches &mdash; we work with what you have.</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="service-card scroll-reveal" style="--delay: 0.5s">
+                    <svg class="service-icon" viewBox="0 0 40 40" fill="none">
+                        <path d="M5 10H20L25 5H35V20L30 25V35H15L10 30H5V10Z" stroke="var(--plasma)" stroke-width="2" stroke-linejoin="round"/>
+                        <circle cx="12" cy="17" r="2" fill="var(--plasma)"/>
+                        <circle cx="28" cy="13" r="2" fill="var(--plasma)"/>
+                        <circle cx="23" cy="28" r="2" fill="var(--plasma)"/>
+                    </svg>
+                    <h3 class="service-title">Industrial Cutting</h3>
+                    <div class="service-spacer"></div>
+                    <p class="service-desc">Structural steel cutting, brackets, templates, and industrial components. Tight tolerances, fast turnaround.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Process -->
+    <section id="process" class="section process-section">
+        <div class="section-container">
+            <div class="section-label">// 03 &mdash; THE PROCESS</div>
+            <h2 class="section-headline">From Design to Metal</h2>
+            
+            <div class="timeline-container scroll-reveal">
+                <!-- SVG connecting dashed line -->
+                <svg class="timeline-line" width="100%" height="20" preserveAspectRatio="none">
+                    <line x1="0" y1="10" x2="100%" y2="10" stroke="var(--cut-line)" stroke-dasharray="8 8" stroke-width="1" />
+                </svg>
+                
+                <div class="process-step" style="--delay: 0.15s">
+                    <div class="step-dot"></div>
+                    <div class="step-number">01</div>
+                    <h3 class="step-title">01 / DESIGN</h3>
+                    <p class="step-desc">Send us your design as a DXF, PDF, image, or even a rough sketch. Our team converts it to machine-ready files.</p>
+                </div>
+                
+                <div class="process-step" style="--delay: 0.3s">
+                    <div class="step-dot"></div>
+                    <div class="step-number">02</div>
+                    <h3 class="step-title">02 / QUOTE</h3>
+                    <p class="step-desc">We confirm material, thickness, quantity, and complexity. You receive a WhatsApp quote within 2 hours.</p>
+                </div>
+                
+                <div class="process-step" style="--delay: 0.45s">
+                    <div class="step-dot"></div>
+                    <div class="step-number">03</div>
+                    <h3 class="step-title">03 / CUT</h3>
+                    <p class="step-desc">Your design is programmed into the CNC plasma machine. Precision cutting begins. Tolerances within 0.1mm.</p>
+                </div>
+                
+                <div class="process-step" style="--delay: 0.6s">
+                    <div class="step-dot"></div>
+                    <div class="step-number">04</div>
+                    <h3 class="step-title">04 / DELIVER</h3>
+                    <p class="step-desc">Finished pieces are cleaned, deburred, and ready for collection or delivery across Kampala.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Materials/Specs -->
+    <section id="specs" class="section specs-section">
+        <div class="section-container">
+            <div class="section-label">// 04 &mdash; SPECIFICATIONS</div>
+            <h2 class="section-headline">What We Cut Through</h2>
+            
+            <div class="specs-grid">
+                <!-- Material 1 -->
+                <div class="spec-card scroll-reveal">
+                    <div class="spec-header">
+                        <div class="spec-label">MATERIAL TYPE 01</div>
+                        <h3 class="spec-title">Mild Steel</h3>
+                    </div>
+                    <div class="spec-table">
+                        <div class="spec-row">
+                            <span class="spec-prop">Thickness Range</span>
+                            <span class="spec-val">1mm &mdash; 25mm</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-prop">Surface Options</span>
+                            <span class="spec-val">Raw, Primed, Powder Coated</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-prop">Best For</span>
+                            <span class="spec-val">Gates, structural, industrial</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-prop">Lead Time</span>
+                            <span class="spec-val">24 &mdash; 48 hours</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Material 2 -->
+                <div class="spec-card scroll-reveal" style="--delay: 0.12s">
+                    <div class="spec-header">
+                        <div class="spec-label">MATERIAL TYPE 02</div>
+                        <h3 class="spec-title">Stainless Steel</h3>
+                    </div>
+                    <div class="spec-table">
+                        <div class="spec-row">
+                            <span class="spec-prop">Thickness Range</span>
+                            <span class="spec-val">1mm &mdash; 12mm</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-prop">Surface Options</span>
+                            <span class="spec-val">Brushed, Mirror, Raw</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-prop">Best For</span>
+                            <span class="spec-val">Signage, interior, food industry</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-prop">Lead Time</span>
+                            <span class="spec-val">48 &mdash; 72 hours</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Material 3 -->
+                <div class="spec-card scroll-reveal" style="--delay: 0.24s">
+                    <div class="spec-header">
+                        <div class="spec-label">MATERIAL TYPE 03</div>
+                        <h3 class="spec-title">Aluminium</h3>
+                    </div>
+                    <div class="spec-table">
+                        <div class="spec-row">
+                            <span class="spec-prop">Thickness Range</span>
+                            <span class="spec-val">1mm &mdash; 20mm</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-prop">Surface Options</span>
+                            <span class="spec-val">Raw, Anodized, Painted</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-prop">Best For</span>
+                            <span class="spec-val">Art panels, lightweight structures</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-prop">Lead Time</span>
+                            <span class="spec-val">24 &mdash; 48 hours</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Quote -->
+    <section id="quote" class="section quote-section">
+        <div class="top-gradient-line"></div>
+        <div class="section-container">
+            <div class="section-label">// 05 &mdash; GET A QUOTE</div>
+            <h2 class="section-headline">Start Your <span class="plasma-text">Cut.</span></h2>
+            
+            <div class="quote-grid">
+                <!-- WhatsApp Option -->
+                <div class="quote-card whatsapp-card scroll-reveal">
+                    <svg class="wa-icon" viewBox="0 0 24 24" fill="#25D366" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.489-1.761-1.663-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51h-.57c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    <h3 class="quote-title">WhatsApp a Quote</h3>
+                    <p class="quote-desc">Send us a message with your design, material preference, and quantity. We respond with a quote in under 2 hours.</p>
+                    <a href="https://wa.me/256758019366?text=Hello,%20I%20would%20like%20a%20plasma%20cutting%20quote.%20My%20project%20is:" target="_blank" class="btn-whatsapp" id="whatsapp-btn-main">Start on WhatsApp &rarr;</a>
+                    <div class="quote-meta">Accepted formats: DXF &middot; PDF &middot; JPG &middot; PNG &middot; Sketch</div>
+                </div>
+                
+                <!-- Form Option -->
+                <div class="quote-card form-card scroll-reveal" style="--delay: 0.15s">
+                    <div class="form-label">OR FILL THE FORM</div>
+                    <!-- Form handled via Formspree -->
+                    <form id="quote-form" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+                        <div class="form-row">
+                            <input type="text" name="name" placeholder="Name" required class="form-input">
+                            <input type="tel" name="phone" placeholder="Phone" required class="form-input">
+                        </div>
+                        <select name="project_type" class="form-input" required>
+                            <option value="" disabled selected>Project Type</option>
+                            <option value="Gate">Gate</option>
+                            <option value="Art Panel">Art Panel</option>
+                            <option value="Signage">Signage</option>
+                            <option value="Architectural">Architectural</option>
+                            <option value="Industrial">Industrial</option>
+                            <option value="Other">Other</option>
+                        </select>
+                        <select name="material" class="form-input" required>
+                            <option value="" disabled selected>Material</option>
+                            <option value="Mild Steel">Mild Steel</option>
+                            <option value="Stainless Steel">Stainless Steel</option>
+                            <option value="Aluminium">Aluminium</option>
+                            <option value="Not Sure">Not Sure</option>
+                        </select>
+                        <input type="number" name="quantity" placeholder="Quantity" min="1" class="form-input" required>
+                        <textarea name="description" rows="4" placeholder="Project Description" class="form-input" required></textarea>
+                        <button type="submit" class="btn-submit">Send Enquiry &rarr;</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <!-- Col 1 -->
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <svg width="16" height="20" viewBox="0 0 20 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-right: 8px;">
+                            <path d="M4 0H16L12 16L10 24L8 16L4 0Z" fill="var(--plasma)"/>
+                        </svg>
+                        <span id="footer-business-name">SBC WORKSHOP</span>
+                    </div>
+                    <p class="footer-desc">Precision plasma cutting in Kampala, Uganda. Custom metalwork built to your exact design.</p>
+                </div>
+                <!-- Col 2 -->
+                <div class="footer-col">
+                    <div class="footer-label">SERVICES</div>
+                    <div class="footer-links">
+                        <a href="#services">Gates &amp; Fencing</a>
+                        <a href="#services">Art Panels</a>
+                        <a href="#services">Signage</a>
+                        <a href="#services">Architectural</a>
+                        <a href="#services">Industrial</a>
+                        <a href="#services">Custom</a>
+                    </div>
+                </div>
+                <!-- Col 3 -->
+                <div class="footer-col">
+                    <div class="footer-label">CONTACT</div>
+                    <div class="footer-contact">
+                        <p>WhatsApp: <span id="footer-phone">+256758019366</span></p>
+                        <p>Email: <span id="footer-email">contact@sbcworkshop.co.ug</span></p>
+                        <p>Kampala, Uganda</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">&copy; <span id="year">2025</span> <span id="footer-copy-name">SBC Workshop</span></div>
+                <div class="credits">Site by Developer</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Global WhatsApp Button -->
+    <a href="https://wa.me/256758019366?text=Hello,%20I%20would%20like%20a%20plasma%20cutting%20quote." target="_blank" class="floating-wa" title="Request a Quote" id="floating-wa">
+        <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.489-1.761-1.663-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51h-.57c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+    
+    <!-- Lightbox for Image Viewing -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-close" id="lightbox-close">&times;</div>
+        <!-- Default empty content -->
+        <div class="lightbox-content" id="lightbox-content"></div>
+    </div>
+
+    <!-- Application Logic -->
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
